@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizzaria Moreilândia - Cardápio & Pedidos</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+        }
+
+        body {
+            background-color: #1a1a1a;
+            color: #ffffff;
+            line-height: 1.6;
+            padding-bottom: 80px;
+        }
+
+        header {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=600&q=80');
+            background-size: cover;
+            background-position: center;
+            text-align: center;
+            padding: 50px 20px;
+            border-bottom: 4px solid #e74c3c;
+        }
+
+        header h1 {
+            font-size: 24px;
+            color: #f1c40f;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        header p {
+            font-size: 14px;
+            color: #ddd;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        h2 {
+            font-size: 18px;
+            color: #e74c3c;
+            margin-bottom: 15px;
+            border-left: 4px solid #f1c40f;
+            padding-left: 8px;
+            text-transform: uppercase;
+        }
+
+        .menu-item {
+            background-color: #262626;
+            border-radius: 8px;
+            padding: 15px;
+            margin-bottom: 15px;
+            border: 1px solid #333;
+        }
+
+        .menu-item h3 {
+            font-size: 16px;
+            color: #f1c40f;
+            margin-bottom: 5px;
+        }
+
+        .menu-item p {
+            font-size: 13px;
+            color: #bbb;
+            margin-bottom: 8px;
+        }
+
+        .price {
+            font-size: 15px;
+            font-weight: bold;
+            color: #2ecc71;
+        }
+
+        .info-box {
+            background-color: #262626;
+            border-radius: 8px;
+            padding: 15px;
+            margin-top: 25px;
+            border-left: 4px solid #2ecc71;
+        }
+
+        .info-box p {
+            font-size: 13px;
+            margin-bottom: 5px;
+        }
+
+        .whatsapp-btn {
+            position: fixed;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: #25d366;
+            color: white;
+            text-decoration: none;
+            padding: 12px 25px;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            width: 90%;
+            max-width: 320px;
+            justify-content: center;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            70% { box-shadow: 0 0 0 10px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Pizzaria Moreilândia</h1>
+        <p>As melhores pizzas artesanais da região direto na sua mesa!</p>
+    </header>
+
+    <div class="container">
+        <h2>🍕 Nossas Pizzas</h2>
+        
+        <div class="menu-grid">
+            <div class="menu-item">
+                <h3>Calabresa Suprema</h3>
+                <p>Molho artesanal, muçarela, calabresa defumada, cebola e orégano de primeira.</p>
+                <div class="price">R$ 38,00</div>
+            </div>
+
+            <div class="menu-item">
+                <h3>Frango com Catupiry</h3>
+                <p>Frango desfiado temperado, muçarela, o legítimo Catupiry e milho verde.</p>
+                <div class="price">R$ 42,00</div>
+            </div>
+
+            <div class="menu-item">
+                <h3>Moda da Casa</h3>
+                <p>Presunto, calabresa, ovos, cebola, pimentão, muçarela e borda recheada grátis.</p>
+                <div class="price">R$ 45,00</div>
+            </div>
+        </div>
+
+        <div class="info-box">
+            <h2>🕒 Funcionamento</h2>
+            <p><strong>Terça a Domingo:</strong> 18:00 às 23:00</p>
+            <p>📍 Entrega rápida em toda a cidade de Moreilândia-PE</p>
+        </div>
+    </div>
+
+    <a href="https://wa.me/5587999999999?text=Quero%20fazer%20um%20pedido" class="whatsapp-btn" target="_blank">
+        🟢 Fazer Pedido via WhatsApp
+    </a>
+
+</body>
+</html>
